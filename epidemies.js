@@ -2,7 +2,14 @@ const filtre = document.querySelector('#statut');
 const filtreZone = document.querySelector('#zone');
 const tableau = document.querySelector('#lignes-epidemies');
 const etat = document.querySelector('#etat');
+
 const epidemieMax = document.querySelector('#epidemie-max');
+const epidemieEst = document.querySelector('#epidemie-est');
+const epidemieOuest = document.querySelector('#epidemie-ouest');
+const epidemieCentrale = document.querySelector('#epidemie-centrale');
+const epidemieNord = document.querySelector('#epidemie-nord');
+const epidemieSud = document.querySelector('#epidemie-sud');
+const epidemieMoyenne = document.querySelector('#epidemie-moyenne');
 let epidemies = [];
 
 function afficherEpidemies() {
@@ -11,12 +18,29 @@ function afficherEpidemies() {
   let nombreAffiche = 0;
   let epidemiePlusInfectes = null;
   let nombreMaximumInfectes = -1;
+  let nombreInfectesEuropeEst = 0;
+  let nombreInfectesEuropeOuest = 0;
+  let nombreInfectesEuropeCentrale = 0;
+  let nombreInfectesEuropeNord = 0;
+  let nombreInfectesEuropeSud = 0;
 
   for (let i = 0; i < epidemies.length; i++) {
     const epidemie = epidemies[i];
     let statut = 'Terminée';
     let zone = epidemie.zone;
     let dateFin = epidemie.dateFin;
+
+    if (epidemie.zone === 'Europe de l’Est') {
+      nombreInfectesEuropeEst += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe de l’Ouest') {
+      nombreInfectesEuropeOuest += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe centrale') {
+      nombreInfectesEuropeCentrale += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe du Nord') {
+      nombreInfectesEuropeNord += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe du Sud') {
+      nombreInfectesEuropeSud += epidemie.nombreInfectes;
+    }
 
     if (dateFin === null) {
       statut = 'Active';
@@ -39,6 +63,7 @@ function afficherEpidemies() {
     const ligne = document.createElement('tr');
     // L’ordre des valeurs correspond à celui des colonnes définies dans le HTML.
     const valeurs = [epidemie.nom, zone, epidemie.nombreInfectes, epidemie.dateDebut, dateFin, statut];
+    if (statut === 'Active') ligne.classList.add('epidemie-active');
     for (let j = 0; j < valeurs.length; j++) {
       const cellule = document.createElement('td');
       cellule.textContent = valeurs[j];
@@ -49,13 +74,31 @@ function afficherEpidemies() {
     nombreAffiche++;
   }
 
+  epidemieEst.textContent = 'Europe de l’Est : ' + nombreInfectesEuropeEst;
+  epidemieOuest.textContent = 'Europe de l’Ouest : ' + nombreInfectesEuropeOuest;
+  epidemieCentrale.textContent = 'Europe centrale : ' + nombreInfectesEuropeCentrale;
+  epidemieNord.textContent = 'Europe du Nord : ' + nombreInfectesEuropeNord;
+  epidemieSud.textContent = 'Europe du Sud : ' + nombreInfectesEuropeSud;
+
   if (nombreAffiche === 0) {
     etat.textContent = 'Aucun signalement pour ce filtre.';
   } else {
     etat.textContent =
-      'Signalements affichés (' + nombreAffiche + ') · Épidémie avec le plus d’infectés : ' +
-      epidemiePlusInfectes.nom + ' (' + nombreMaximumInfectes + ' infectés)';
+      'Signalements affichés (' + nombreAffiche + ')';
   }
+}
+
+function RechercherEpidemies() {
+  const rechercheInput = document.querySelector('#recherche');
+  const rechercheValeur = rechercheInput.value.toLowerCase();
+
+  // Filter the epidemics based on the search term
+  const epidemiesFiltrees = epidemies.filter(epidemie => {
+    return epidemie.nom.toLowerCase().includes(rechercheValeur);
+  });
+
+  // Update the display with the filtered results
+  afficherEpidemies(epidemiesFiltrees);
 }
 
 async function chargerEpidemies() {
@@ -71,7 +114,7 @@ async function chargerEpidemies() {
     if (!Array.isArray(epidemies)) {
       throw new Error('Une liste de signalements est attendue.');
     }
-
+    
     let plusInfectes = epidemies[0];
     for (let i = 1; i < epidemies.length; i++) {
       if (epidemies[i].nombreInfectes > plusInfectes.nombreInfectes) {
@@ -81,13 +124,24 @@ async function chargerEpidemies() {
     epidemieMax.textContent =
       'Épidémie avec le plus d’infectés : ' + plusInfectes.nom +
       ' (' + plusInfectes.nombreInfectes + ' infectés)';
-
+    epidemieMoyenne.textContent =
+      'Nombre moyen d’infectés : ' + MoyenneInfectes(epidemies).toFixed(2);
+    
+    
     afficherEpidemies();
     filtre.disabled = false;
     filtreZone.disabled = false;
   } catch {
     etat.textContent = 'Impossible de charger les données épidémiologiques.';
   }
+}
+
+function MoyenneInfectes(epidemies) {
+  let totalInfectes = 0;
+  for (let i = 0; i < epidemies.length; i++) {
+    totalInfectes += epidemies[i].nombreInfectes;
+  }
+  return totalInfectes / epidemies.length;
 }
 
 // Le filtre utilise les données déjà chargées dans le navigateur.

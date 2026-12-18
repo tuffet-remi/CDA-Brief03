@@ -45,11 +45,26 @@ nav a {
 .marque,
 [aria-current="page"] {
   font-weight: 700;
+  color: #fff;
+  border: 1px solid #92a6ba;
+  border-radius: .5rem .5rem 0 0;
+  border-radius: .3rem .3rem 0 0;
+  background: linear-gradient(120deg, #10293f, #184d60);
+  padding: .3rem .65rem;
 }
 
 nav a:hover,
 [aria-current="page"] {
   text-decoration: underline;
+}
+
+#modesombre:hover {
+  text-decoration: none;
+}
+
+.marque,
+[aria-current="page"] {
+  text-decoration: none;
 }
 
 main {
@@ -145,6 +160,35 @@ select {
   overflow: visible;
 }
 
+body.mode-sombre {
+  background: #1f2021;
+  color: #f2f6fa;
+}
+
+body.mode-sombre .entete,
+body.mode-sombre .pied,
+body.mode-sombre .indicateurs div,
+body.mode-sombre .bloc,
+body.mode-sombre .tableau,
+body.mode-sombre select,
+body.mode-sombre thead {
+  background: #2a2f35;
+  color: #f2f6fa;
+  border-color: #4c5966;
+}
+
+body.mode-sombre tbody tr:nth-child(even) {
+  background: #24282d;
+}
+
+body.mode-sombre dd {
+  color: #a9d6e5;
+}
+
+.modesombre{
+  text-decoration: none;
+}
+
 table {
   width: 100%;
   min-width: 38rem;
@@ -163,6 +207,19 @@ thead {
 
 tbody tr:nth-child(even) {
   background: #f5f8fb;
+}
+
+tbody tr.epidemie-active td {
+  border-top: 1px solid #ff0000;
+  border-bottom: 1px solid #ff0000;
+}
+
+tbody tr.epidemie-active td:first-child {
+  border-left: 3px solid #ff0000;
+}
+
+tbody tr.epidemie-active td:last-child {
+  border-right: 3px solid #ff0000;
 }
 
 tbody tr.epidemie-plus-infectes {

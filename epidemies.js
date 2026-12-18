@@ -4,15 +4,12 @@ const tableau = document.querySelector('#lignes-epidemies');
 const etat = document.querySelector('#etat');
 
 const epidemieMax = document.querySelector('#epidemie-max');
-<<<<<<< HEAD
 const epidemieEst = document.querySelector('#epidemie-est');
 const epidemieOuest = document.querySelector('#epidemie-ouest');
 const epidemieCentrale = document.querySelector('#epidemie-centrale');
 const epidemieNord = document.querySelector('#epidemie-nord');
 const epidemieSud = document.querySelector('#epidemie-sud');
-=======
 const epidemieMoyenne = document.querySelector('#epidemie-moyenne');
->>>>>>> romain
 let epidemies = [];
 
 function afficherEpidemies() {

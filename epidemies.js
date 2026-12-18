@@ -2,6 +2,7 @@ const filtre = document.querySelector('#statut');
 const filtreZone = document.querySelector('#zone');
 const recherche = document.querySelector('#recherche');
 const tableau = document.querySelector('#lignes-epidemies');
+const enteteTableau = document.querySelector('#entete-tableau');
 const etat = document.querySelector('#etat');
 
 const epidemieMax = document.querySelector('#epidemie-max');
@@ -79,6 +80,9 @@ function afficherEpidemies() {
 
     tableau.appendChild(ligne);
     nombreAffiche++;
+    if (epidemie === null) {
+      epidemieMax.textContent = 'Aucun résultat trouvé.';
+    }
   }
 
   epidemieEst.textContent = 'Europe de l’Est : ' + nombreInfectesEuropeEst;
@@ -87,8 +91,10 @@ function afficherEpidemies() {
   epidemieNord.textContent = 'Europe du Nord : ' + nombreInfectesEuropeNord;
   epidemieSud.textContent = 'Europe du Sud : ' + nombreInfectesEuropeSud;
 
+  enteteTableau.hidden = nombreAffiche === 0;
+
   if (nombreAffiche === 0) {
-    etat.textContent = 'Aucun signalement pour ce filtre.';
+    etat.textContent = 'Aucun résultat pour cette recherche et ces filtres.';
   } else {
     etat.textContent =
       'Signalements affichés (' + nombreAffiche + ')';

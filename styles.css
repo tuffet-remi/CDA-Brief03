@@ -45,11 +45,21 @@ nav a {
 .marque,
 [aria-current="page"] {
   font-weight: 700;
+  color: #fff;
+  border: 1px solid #92a6ba;
+  border-radius: .3rem .3rem 0 0;
+  background: linear-gradient(120deg, #10293f, #184d60);
+  padding: .3rem .65rem;
 }
 
 nav a:hover,
 [aria-current="page"] {
   text-decoration: underline;
+}
+
+.marque,
+[aria-current="page"] {
+  text-decoration: none;
 }
 
 main {

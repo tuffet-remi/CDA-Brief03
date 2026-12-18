@@ -1,13 +1,16 @@
 <!doctype html>
 <html lang="fr">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Épidémies · Simplon Tech / ECDC</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon-simplon.svg">
   <script src="epidemies.js" defer></script>
   <script src="modesombre.js" defer></script>
 </head>
+
 <body>
   <div id="menu"></div>
 
@@ -16,6 +19,11 @@
       <h1 id="titre">Épidémies</h1>
       <p>Consultez les signalements fictifs par zone et par statut.</p>
       <p id="epidemie-max">Épidémie avec le plus d’infectés : —</p>
+      <p id="epidemie-est">Europe de l’Est : —</p>
+      <p id="epidemie-ouest">Europe de l’Ouest : —</p>
+      <p id="epidemie-centrale">Europe centrale : —</p>
+      <p id="epidemie-nord">Europe du Nord : —</p>
+      <p id="epidemie-sud">Europe du Sud : —</p>
       <p id="epidemie-moyenne">Nombre moyen d’infectés : —</p>
     </section>
 
@@ -36,12 +44,10 @@
         <option value="Europe du Sud">Europe du Sud</option>
       </select>
     </div>
-    <div class="recherche">
-      <label for="recherche">Rechercher par nom d’épidémie</label>
-      <input id="recherche" type="text" placeholder="Nom de l’épidémie">
-    </div>
     <p id="etat" class="etat" role="status"></p>
-    <noscript><p>Activez JavaScript pour afficher les signalements.</p></noscript>
+    <noscript>
+      <p>Activez JavaScript pour afficher les signalements.</p>
+    </noscript>
 
     <div class="tableau" role="region" aria-label="Liste des signalements" tabindex="0">
       <table aria-label="Épidémies recensées">
@@ -62,4 +68,5 @@
   <div id="pied"></div>
   <script src="commun.js"></script>
 </body>
+
 </html>

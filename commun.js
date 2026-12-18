@@ -16,3 +16,9 @@ document.getElementById('pied').innerHTML =
   '<footer class="pied">' +
     '<div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>' +
   '</footer>';
+
+const page = window.location.pathname.split('/').pop() || 'index.html';
+const lienActif = document.querySelector('nav a[href="' + page + '"]');
+if (lienActif) {
+  lienActif.setAttribute('aria-current', 'page');
+}

@@ -24,7 +24,6 @@ function afficherIndicateurs(epidemies) {
   document.querySelector('#total-infectes').textContent = totalInfectes;
   document.querySelector('#total-zones').textContent = zones.length;
 }
-
 async function chargerIndicateurs() {
   const etat = document.querySelector('#etat');
   etat.textContent = 'Chargement des données…';

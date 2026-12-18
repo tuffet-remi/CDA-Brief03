@@ -165,6 +165,11 @@ tbody tr:nth-child(even) {
   background: #f5f8fb;
 }
 
+tbody tr.epidemie-plus-infectes {
+  background: #ffe7a3;
+  font-weight: 700;
+}
+
 .pied {
   margin-top: auto;
   padding-block: 0.85rem;

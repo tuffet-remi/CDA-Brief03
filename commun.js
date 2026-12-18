@@ -1,17 +1,15 @@
 const page = window.location.pathname.split('/').pop() || 'index.html';
-const estAccueil = page === 'index.html';
-
 const logo = '<img src="images/embleme-simplon-tech-cliquable.svg" alt="Simplon Tech - Accueil" width="88" height="59">';
-
-const logoNavigation = estAccueil
-  ? logo
-  : '<a href="index.html">' + logo + '</a>';
+const logoNavigation =
+  '<a class="logo-entete" href="index.html">' +
+    logo +
+    '<span class="marque">Simplon Tech / ECDC</span>' +
+  '</a>';
 
 document.getElementById('menu').innerHTML =
   '<header class="entete">' +
     '<div class="conteneur barre">' +
       logoNavigation +
-      '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
       '<nav aria-label="Navigation principale">' +
         '<a href="index.html">Accueil</a>' +
         '<a href="epidemies.html">Épidémies</a>' +
@@ -19,8 +17,8 @@ document.getElementById('menu').innerHTML =
         '<a href="presentation.html">Présentation Simplon Tech</a>' +
         '<a href="presentation-ecdc.html">Présentation ECDC</a>' +
         '<a href="contact.html">Contact</a>' +
-        '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
       '</nav>' +
+      '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
     '</div>' +
   '</header>';
 

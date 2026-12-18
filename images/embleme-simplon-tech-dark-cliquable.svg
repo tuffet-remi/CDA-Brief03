@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="22 82 1408 944"
+   width="704"
+   height="472"
+   role="img"
+   aria-labelledby="titre"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="embleme-simplon-tech.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="19.779661"
+     inkscape:cx="356.30034"
+     inkscape:cy="431.37746"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <title
+     id="titre">Simplon Tech</title>
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient8">
+      <stop
+         style="stop-color:#6f0c1e;stop-opacity:1;"
+         offset="0"
+         id="stop7" />
+      <stop
+         style="stop-color:#dc143c;stop-opacity:1;"
+         offset="0.64192575"
+         id="stop8" />
+      <stop
+         style="stop-color:#ef5777;stop-opacity:0.60517037;"
+         offset="1"
+         id="stop9" />
+    </linearGradient>
+    <clipPath
+       id="passages-du-serpent"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         d="M687 240 H762.7 V381.049 Q724.85 373.342 687 380.138 Z M687 469.359 Q724.85 458.445 762.7 475.157 V595.022 Q724.85 582.313 687 564.763 Z M687 671.365 Q724.85 681.824 762.7 704.472 V802.532 Q724.85 821.255 687 813.662 Z M687 904.708 Q724.85 910.302 762.7 899.905 V1030 H687 Z"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="passages-piste-blanche"
+       clipPathUnits="userSpaceOnUse">
+      <use
+         xlink:href="#path1"
+         transform="matrix(1.1679717,0,0,1.0237028,-120.62239,-21.026197)"
+         id="use1" />
+    </clipPath>
+    <linearGradient
+       xlink:href="#linearGradient8"
+       id="linearGradient7"
+       gradientUnits="userSpaceOnUse"
+       x1="517.5636"
+       y1="681.50452"
+       x2="910.37274"
+       y2="382.33646" />
+  </defs>
+  <g
+     inkscape:groupmode="layer"
+     id="baton-central"
+     inkscape:label="Bâton central">
+    <circle
+       id="support-contact"
+       inkscape:label="Support du contact bleu bas"
+       cx="726"
+       cy="973.24207"
+       r="26.154028"
+       fill="#ffffff"
+       style="display:inline;stroke-width:0.688264" />
+    <circle
+       id="contact"
+       inkscape:label="Contact rouge"
+       cx="726"
+       cy="973"
+       r="16"
+       fill="#dc143c"
+       style="display:inline" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="tete-baton"
+     inkscape:label="Tête rouge du bâton"
+     transform="matrix(1.0031787,0,0,0.90042564,-4.023628,14.467856)"
+     style="display:inline">
+    <path
+       id="t-tech"
+       inkscape:label="T blanc à contour bleu"
+       fill="#ffffff"
+       stroke="#dc143c"
+       stroke-width="12"
+       stroke-linejoin="miter"
+       d="m 633.40647,143.0503 h 187.46966 l -17.58211,41.48146 -63.95128,-0.10696 -0.70552,99.06569 -22.76902,0.99665 -0.33399,-100.47364 -65.47353,-0.51824 z"
+       style="display:inline;fill:#dc143c;fill-opacity:1;stroke:#ffffff;stroke-width:7.34626798;stroke-dasharray:none;stroke-opacity:1"
+       sodipodi:nodetypes="ccccccccc" />
+  </g>
+  <g
+     id="fut-et-piste"
+     inkscape:label="Fût et piste"
+     clip-path="url(#passages-du-serpent)"
+     transform="matrix(1.1679717,0,0,1.0010011,-120.82462,-8.5907282)"
+     style="display:inline">
+    <rect
+       id="fut"
+       inkscape:label="Fût bleu pétrole"
+       x="711.71429"
+       y="261.28113"
+       width="25.837702"
+       height="704.12848"
+       fill="#ffffff"
+       style="stroke-width:0.781625;stroke-dasharray:none" />
+    <path
+       id="piste"
+       inkscape:label="Piste rouge"
+       d="m 724.59459,971.29521 0.0866,-10.06437 V 249.48701"
+       fill="none"
+       stroke="#dc143c"
+       stroke-width="14.2175"
+       stroke-linecap="butt"
+       sodipodi:nodetypes="ccc" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="aile-gauche"
+     inkscape:label="Aile gauche"
+     style="display:inline">
+    <path
+       id="plume-gauche-1"
+       inkscape:label="Plume 1 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 47,139 153,11 323,7 72,55 32,64 c 8,16 30,29 66,38 v 28 C 637,335 608,322 592,292 L 561,233 503,193 H 102 Z" />
+    <path
+       id="plume-gauche-2"
+       inkscape:label="Plume 2 · Rouge crimson"
+       fill="#dc143c"
+       d="m 116,209 h 385 l 46,30 -69,-6 -303,28 z" />
+    <path
+       id="plume-gauche-3"
+       inkscape:label="Plume 3 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 197,278 281,-33 75,5 13,24 -67,2 -251,39 z" />
+    <path
+       id="plume-gauche-4"
+       inkscape:label="Plume 4 · Rouge crimson"
+       fill="#dc143c"
+       d="m 272,326 178,-26 62,-12 57,-2 13,19 -248,58 z" />
+    <path
+       id="plume-gauche-5"
+       inkscape:label="Plume 5 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 354,376 234,-60 19,16 -190,77 z" />
+    <path
+       id="plume-gauche-6"
+       inkscape:label="Plume 6 · Rouge crimson"
+       fill="#dc143c"
+       d="m 446,418 175,-78 57,14 c -50,11 -93,32 -131,66 z" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="aile-droite"
+     inkscape:label="Aile droite"
+     style="display:inline">
+    <path
+       id="plume-droite-1"
+       inkscape:label="Plume 1 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 1405,139 -153,11 -323,7 -72,55 -32,64 c -8,16 -30,29 -66,38 v 28 c 56,-7 85,-20 101,-50 l 31,-59 58,-40 h 401 z" />
+    <path
+       id="plume-droite-2"
+       inkscape:label="Plume 2 · Rouge crimson"
+       fill="#dc143c"
+       d="M 1336,209 H 951 l -46,30 69,-6 303,28 z" />
+    <path
+       id="plume-droite-3"
+       inkscape:label="Plume 3 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 1255,278 -281,-33 -75,5 -13,24 67,2 251,39 z" />
+    <path
+       id="plume-droite-4"
+       inkscape:label="Plume 4 · Rouge crimson"
+       fill="#dc143c"
+       d="m 1180,326 -178,-26 -62,-12 -57,-2 -13,19 248,58 z" />
+    <path
+       id="plume-droite-5"
+       inkscape:label="Plume 5 · Bleu pétrole"
+       fill="#ffffff"
+       d="m 1098,376 -234,-60 -19,16 190,77 z" />
+    <path
+       id="plume-droite-6"
+       inkscape:label="Plume 6 · Rouge crimson"
+       fill="#dc143c"
+       d="m 1006,418 -175,-78 -57,14 c 50,11 93,32 131,66 z" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="serpent"
+     inkscape:label="Serpent en S"
+     style="display:inline">
+    <path
+       id="corps-serpent"
+       inkscape:label="Corps du serpent"
+       fill="#ffffff"
+       d="m 520,716 c 55,69 120,106 188,106 60,0 102,-27 102,-70 0,-49 -46,-70 -111,-89 -101,-29.5 -169,-78 -169,-146 0,-79 90,-144 192,-144 68,0 125,24 158,69 15,20.45 -26,38 -50,38 -41,0 -44,-33 -113,-33 -52,0 -91,24 -91,59 0,36 43,59 102,77 95,29 178,63 178,157 0,91 -89,159 -194,159 -106,0 -192,-76 -192,-183 z"
+       style="stroke:url(#linearGradient7);stroke-width:4.32526;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="g5"
+     inkscape:label="Serpent intérieur blanc"
+     transform="matrix(1.0585912,0,0,1.0585912,-18.619329,-40.434845)"
+     style="display:inline">
+    <path
+       id="path5"
+       inkscape:label="Corps du serpent"
+       fill="#ffffff"
+       d="m 528.34788,753.56546 c 32.41564,52.63324 92.87335,88.76616 158.99897,88.76616 73.68284,0 130.17301,-38.49455 130.17301,-99.42459 0,-61.40236 -59.32413,-84.73526 -131.58999,-106.74564 C 611.77471,613.57557 551.8838,584.20554 551.8838,521.3862 c 0,-65.18097 67.92045,-117.89253 145.3819,-117.89253 53.37282,0 106.27331,15.39782 128.94496,47.51598 11.33582,16.05908 -7.55722,24.08862 -28.33956,24.08862 -34.00746,0 -50.06654,-27.58383 -101.55006,-27.58383 -66.59794,0 -120.82095,30.89011 -120.82095,73.39944 0,44.39863 53.27836,75.00534 117.13681,94.46517 90.11978,27.46254 146.04316,59.51306 146.04316,127.52798 0,71.79353 -69.62083,116.85342 -150.86088,116.85342 -80.76772,0 -136.50218,-45.05989 -159.4713,-106.19499 z"
+       style="fill:#12516b;fill-opacity:1;stroke:#12516b;stroke-width:0;stroke-dasharray:none;stroke-opacity:1" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="oeil"
+     inkscape:label="Œil rouge du serpent"
+     style="display:inline">
+    <path
+       id="oeil-serpent"
+       inkscape:label="Œil en amande"
+       fill="#dc143c"
+       d="m 802,411 q 30,4 46,26 -36,13 -46,-26 z" />
+  </g>
+</svg>

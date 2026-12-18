@@ -11,6 +11,7 @@ const epidemieCentrale = document.querySelector('#epidemie-centrale');
 const epidemieNord = document.querySelector('#epidemie-nord');
 const epidemieSud = document.querySelector('#epidemie-sud');
 const epidemieMoyenne = document.querySelector('#epidemie-moyenne');
+const reinitialiser = document.querySelector('#reinitialiser');
 let epidemies = [];
 
 function afficherEpidemies() {
@@ -124,6 +125,7 @@ async function chargerEpidemies() {
     afficherEpidemies();
     filtre.disabled = false;
     filtreZone.disabled = false;
+    reinitialiser.disabled = false;
   } catch {
     etat.textContent = 'Impossible de charger les données épidémiologiques.';
   }
@@ -137,8 +139,18 @@ function MoyenneInfectes(epidemies) {
   return totalInfectes / epidemies.length;
 }
 
+function reinitialiserFiltres() {
+  filtre.value = 'Toutes';
+  filtreZone.value = 'Toutes';
+  recherche.value = '';
+
+  afficherEpidemies();
+}
+
 // Le filtre utilise les données déjà chargées dans le navigateur.
 filtre.addEventListener('change', afficherEpidemies);
 filtreZone.addEventListener('change', afficherEpidemies);
 recherche.addEventListener('input', afficherEpidemies);
+reinitialiser.addEventListener('click', reinitialiserFiltres);
 chargerEpidemies();
+

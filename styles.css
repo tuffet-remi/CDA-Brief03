@@ -181,7 +181,15 @@ body.mode-sombre dd {
   color: #a9d6e5;
 }
 
-.modesombre{
+body.mode-sombre img[src="images/simplon-tech.png"] {
+  content: url("images/simplon-tech-dark.png");
+}
+
+body.mode-sombre img[src="images/embleme-simplon-tech-cliquable.svg"] {
+  content: url("images/embleme-simplon-tech-dark-cliquable.svg");
+}
+
+.modesombre {
   text-decoration: none;
 }
 
@@ -291,6 +299,11 @@ tbody tr:hover {
     width: 100%;
     text-align: center;
   }
+
+  #reinitialiser {
+    margin-left: 0;
+    width: 100%;
+  }
 }
 
 button:hover,
@@ -300,13 +313,14 @@ a:hover {
   cursor: pointer;
 }
 
-  .logo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-  }
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
 
+<<<<<<< HEAD
   .logo img {
     width: 100%;
     max-width: 18rem;
@@ -352,3 +366,38 @@ button {
   padding: .3rem .65rem;
   align-items: flex-start;
 }
+=======
+.logo img {
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+}
+
+.recherche {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+#reinitialiser {
+  background-color: #12516b;
+  color: white;
+  border: 1px solid #12516b;
+  border-radius: 0.4rem;
+  padding: 0.6rem 1rem;
+  font: inherit;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+#reinitialiser:hover:not(:disabled) {
+  background-color: crimson;
+  border-color: crimson;
+}
+
+#reinitialiser:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+>>>>>>> 05b206168bb0b8966b6554b9a26302af9df7bf88

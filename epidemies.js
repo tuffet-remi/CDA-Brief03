@@ -53,7 +53,7 @@ function afficherEpidemies() {
     etat.textContent = 'Aucun signalement pour ce filtre.';
   } else {
     etat.textContent =
-      'Signalements affichés (' + nombreAffiche + ') · Épidémie la plus infectée : ' +
+      'Signalements affichés (' + nombreAffiche + ') · Épidémie avec le plus d’infectés : ' +
       epidemiePlusInfectes.nom + ' (' + nombreMaximumInfectes + ' infectés)';
   }
 }
@@ -79,7 +79,7 @@ async function chargerEpidemies() {
       }
     }
     epidemieMax.textContent =
-      'Épidémie la plus infectée : ' + plusInfectes.nom +
+      'Épidémie avec le plus d’infectés : ' + plusInfectes.nom +
       ' (' + plusInfectes.nombreInfectes + ' infectés)';
 
     afficherEpidemies();

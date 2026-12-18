@@ -88,6 +88,19 @@ function afficherEpidemies() {
   }
 }
 
+function RechercherEpidemies() {
+  const rechercheInput = document.querySelector('#recherche');
+  const rechercheValeur = rechercheInput.value.toLowerCase();
+
+  // Filter the epidemics based on the search term
+  const epidemiesFiltrees = epidemies.filter(epidemie => {
+    return epidemie.nom.toLowerCase().includes(rechercheValeur);
+  });
+
+  // Update the display with the filtered results
+  afficherEpidemies(epidemiesFiltrees);
+}
+
 async function chargerEpidemies() {
   etat.textContent = 'Chargement des données…';
 

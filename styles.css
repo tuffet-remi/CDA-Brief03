@@ -1,3 +1,23 @@
+:root {
+  --color-bg: #ffffff;
+  --color-bg-alt: #f2f6fa;
+  --color-gradient: linear-gradient(120deg, #10293f, #184d60);
+  --color-dark: #2a2f35;
+  --color-dark-alt: #1f2021;
+  --color-dark-text: #f2f6fa;
+  --color-dark-border: #4c5966;
+  --color-dark-clear: #a9d6e5;
+  --color-dark-even: #24282d;
+  --color-bg-even: #f5f8fb;
+  --color-text: #172a40;
+  --color-text-alt: #12516b;
+  --color-text-clear: #ffffff;
+  --color-border: #d5e0eb;
+  --color-border-alt: #92a6ba;
+  --color-danger: #dc2626;
+  --color-hover: #10293f3f;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -7,8 +27,8 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  background: #f2f6fa;
-  color: #172a40;
+  background: var(--color-bg-alt);
+  color: var(--color-text);
   font: 1rem/1.6 system-ui, sans-serif;
 }
 
@@ -18,8 +38,8 @@ body {
 }
 
 .entete {
-  background: #fff;
-  border-bottom: 1px solid #d5e0eb;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .barre,
@@ -54,11 +74,11 @@ nav a:hover,
 .marque,
 [aria-current="page"] {
   font-weight: 700;
-  color: #fff;
-  border: 1px solid #92a6ba;
+  color: var(--color-text-clear);
+  border: 1px solid var(--color-border-alt);
   border-radius: .5rem .5rem 0 0;
   border-radius: .3rem .3rem 0 0;
-  background: linear-gradient(120deg, #10293f, #184d60);
+  background: var(--color-gradient);
   padding: .3rem .65rem;
 }
 
@@ -70,8 +90,8 @@ main {
   margin-bottom: 1.75rem;
   padding: clamp(1.25rem, 4vw, 2.75rem);
   border-radius: 0.9rem;
-  background: linear-gradient(120deg, #10293f, #184d60);
-  color: #fff;
+  background: var(--color-gradient);
+  color: var(--color-text-clear);
 }
 
 .intro-accueil {
@@ -113,9 +133,9 @@ h2 {
 .indicateurs div,
 .bloc,
 .tableau {
-  border: 1px solid #d5e0eb;
+  border: 1px solid var(--color-border);
   border-radius: 0.7rem;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .indicateurs div,
@@ -129,16 +149,16 @@ h2 {
 
 dd {
   margin: 0;
-  color: #12516b;
+  color: var(--color-text-alt);
   font-size: 2rem;
   font-weight: 700;
 }
 
 select {
   padding: 0.4rem 0.65rem;
-  border: 1px solid #92a6ba;
+  border: 1px solid var(--color-border-alt);
   border-radius: 0.35rem;
-  background: #fff;
+  background: var(--color-bg);
   color: inherit;
   font: inherit;
 }
@@ -157,8 +177,8 @@ select {
 }
 
 body.mode-sombre {
-  background: #1f2021;
-  color: #f2f6fa;
+  background: var(--color-dark-alt);
+  color: var(--color-dark-text);
 }
 
 body.mode-sombre .entete,
@@ -168,17 +188,17 @@ body.mode-sombre .bloc,
 body.mode-sombre .tableau,
 body.mode-sombre select,
 body.mode-sombre thead {
-  background: #2a2f35;
-  color: #f2f6fa;
-  border-color: #4c5966;
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  border-color: var(--color-dark-border);
 }
 
 body.mode-sombre tbody tr:nth-child(even) {
-  background: #24282d;
+  background: var(--color-dark-even);
 }
 
 body.mode-sombre dd {
-  color: #a9d6e5;
+  color: var(--color-dark-clear);
 }
 
 body.mode-sombre img[src="images/simplon-tech.png"] {
@@ -206,33 +226,33 @@ td {
 }
 
 thead {
-  background: #e2edf4;
+  background: var(--color-bg-alt);
 }
 
 tbody tr:nth-child(even) {
-  background: #f5f8fb;
+  background: var(--color-bg-even);
 }
 
 tbody tr.epidemie-active td {
-  border-top: 1px solid #ff0000;
-  border-bottom: 1px solid #ff0000;
+  border-top: 1px solid var(--color-danger);
+  border-bottom: 1px solid var(--color-danger);
 }
 
 tbody tr.epidemie-active td:first-child {
-  border-left: 3px solid #ff0000;
+  border-left: 3px solid var(--color-danger);
 }
 
 tbody tr.epidemie-active td:last-child {
-  border-right: 3px solid #ff0000;
+  border-right: 3px solid var(--color-danger);
 }
 
 tbody tr.epidemie-plus-infectes {
-  background: #ffe7a3;
+  background: var(--color-bg-alt);
   font-weight: 700;
 }
 
 tbody tr:hover {
-  background: #10293f20;
+  background: var(--color-hover);
 }
 
 #pied {
@@ -241,9 +261,9 @@ tbody tr:hover {
 
 .pied {
   padding-block: 0.85rem;
-  border-top: 1px solid #747b81;
-  background: #fff;
-  color: #1f2021;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg);
+  color: var(--color-text);
   font-size: 0.9rem;
   text-align: center;
 }
@@ -314,6 +334,18 @@ tbody tr:hover {
     margin-left: 0;
     width: 100%;
   }
+
+  .entete {
+    position: relative;
+  }
+
+  #modesombre {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.4rem;
+    padding: 0.3rem;
+  }
 }
 
 button:hover,
@@ -330,11 +362,11 @@ a:hover {
   width: 100%;
 }
 
-  .logo img {
-    width: 100%;
-    max-width: 18rem;
-    height: auto;
-  }
+.logo img {
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+}
 
 
 form {
@@ -375,6 +407,7 @@ button {
   padding: .3rem .65rem;
   align-items: flex-start;
 }
+
 .logo img {
   width: 100%;
   max-width: 18rem;
@@ -407,4 +440,90 @@ button {
 #reinitialiser:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.faq {
+  margin: 2rem 0;
+}
+
+.faq details {
+  margin-bottom: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #12516b;
+  border-radius: 0.6rem;
+  background-color: #fff;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #12516b;
+}
+
+.faq details[open] {
+  border-color: crimson;
+}
+
+.faq details p {
+  margin: 1rem 0 0;
+}
+
+body.mode-sombre .faq details {
+  background-color: #2a2f35;
+  color: #f2f6fa;
+}
+
+body.mode-sombre .faq summary {
+  color: #f2f6fa;
+}
+
+body.mode-sombre .conclusion {
+  color: #ffffff;
+}
+
+body.mode-sombre .faq a,
+body.mode-sombre .faq a:visited {
+  color: #a9d6e5;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+body.mode-sombre .faq a:hover {
+  color: #ffffff;
+}
+
+.conclusion {
+  text-align: center;
+  color: #12516b;
+  font-style: italic;
+  font-weight: bold;
+  margin-top: 1.5rem;
+}
+
+.missions {
+  margin: 2rem 0;
+}
+
+.missions li {
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.missions li::marker {
+  color: crimson;
+}
+
+.missions a {
+  color: #12516b;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+body.mode-sombre .missions a,
+body.mode-sombre .missions a:visited {
+  color: #a9d6e5;
+}
+
+body.mode-sombre .missions a:hover {
+  color: #ffffff;
 }

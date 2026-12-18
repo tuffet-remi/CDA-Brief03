@@ -152,7 +152,8 @@ select {
 }
 
 .tableau {
-  overflow: visible;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 body.mode-sombre {

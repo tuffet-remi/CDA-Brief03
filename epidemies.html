@@ -1,21 +1,27 @@
 <!doctype html>
 <html lang="fr">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Épidémies · Simplon Tech / ECDC</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="images/favicon-simplon.svg">
   <script src="epidemies.js" defer></script>
 </head>
+
 <body>
   <header class="entete">
     <div class="conteneur barre">
+      <a href="index.html">
+        <img src="images/embleme-simplon-tech.svg" alt="Simplon Tech – Accueil" width="88" height="59">
+      </a>
       <a class="marque" href="index.html">Simplon Tech / ECDC</a>
       <nav aria-label="Navigation principale">
         <a href="index.html">Accueil</a>
         <a href="epidemies.html" aria-current="page">Épidémies</a>
         <a href="simulation.html">Simulation</a>
-         <a href="presentation.html">Présentation</a>
+        <a href="presentation.html">Présentation</a>
       </nav>
     </div>
   </header>
@@ -45,7 +51,9 @@
       </select>
     </div>
     <p id="etat" class="etat" role="status"></p>
-    <noscript><p>Activez JavaScript pour afficher les signalements.</p></noscript>
+    <noscript>
+      <p>Activez JavaScript pour afficher les signalements.</p>
+    </noscript>
 
     <div class="tableau" role="region" aria-label="Liste des signalements" tabindex="0">
       <table aria-label="Épidémies recensées">
@@ -67,4 +75,5 @@
     <div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>
   </footer>
 </body>
+
 </html>

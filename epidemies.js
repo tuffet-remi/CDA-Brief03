@@ -1,5 +1,6 @@
 const filtre = document.querySelector('#statut');
 const filtreZone = document.querySelector('#zone');
+const recherche = document.querySelector('#recherche');
 const tableau = document.querySelector('#lignes-epidemies');
 const etat = document.querySelector('#etat');
 
@@ -23,6 +24,7 @@ function afficherEpidemies() {
   let nombreInfectesEuropeCentrale = 0;
   let nombreInfectesEuropeNord = 0;
   let nombreInfectesEuropeSud = 0;
+  const nomRecherche = recherche.value.toLowerCase();
 
   for (let i = 0; i < epidemies.length; i++) {
     const epidemie = epidemies[i];
@@ -52,6 +54,10 @@ function afficherEpidemies() {
     }
 
     if (filtreZone.value !== 'Toutes' && filtreZone.value !== epidemie.zone) {
+      continue;
+    }
+
+    if (!epidemie.nom.toLowerCase().includes(nomRecherche)) {
       continue;
     }
 
@@ -86,13 +92,6 @@ function afficherEpidemies() {
     etat.textContent =
       'Signalements affichés (' + nombreAffiche + ')';
   }
-}
-
-function RechercherEpidemies() {
-  const rechercheInput = document.querySelector('#recherche');
-  const rechercheValeur = rechercheInput.value.toLowerCase();
-
-  
 }
 
 async function chargerEpidemies() {
@@ -141,4 +140,5 @@ function MoyenneInfectes(epidemies) {
 // Le filtre utilise les données déjà chargées dans le navigateur.
 filtre.addEventListener('change', afficherEpidemies);
 filtreZone.addEventListener('change', afficherEpidemies);
+recherche.addEventListener('input', afficherEpidemies);
 chargerEpidemies();

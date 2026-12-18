@@ -168,9 +168,9 @@ tbody tr:nth-child(even) {
 .pied {
   margin-top: auto;
   padding-block: 0.85rem;
-  border-top: 1px solid #d5e0eb;
+  border-top: 1px solid #747b81;
   background: #fff;
-  color: #c9d2da;
+  color: #1f2021;
   font-size: 0.9rem;
 }
 

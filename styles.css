@@ -264,6 +264,16 @@ tbody tr:hover {
   justify-content: center;
 }
 
+@media (min-width: 601px) {
+  .presentation .indicateurs {
+    display: flex;
+  }
+
+  .presentation .indicateurs div {
+    flex: 1;
+  }
+}
+
 .presentation .conclusion {
   text-align: center;
   color: #12516b;

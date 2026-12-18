@@ -291,3 +291,15 @@ a:hover {
   cursor: pointer;
 }
 
+  .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+  }
+
+  .logo img {
+    width: 100%;
+    max-width: 18rem;
+    height: auto;
+  }

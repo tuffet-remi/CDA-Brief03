@@ -6,13 +6,30 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Présentation · Simplon Tech / ECDC</title>
     <link rel="stylesheet" href="styles.css">
-    <script src="modesombre.js" defer></script>
+    <link rel="icon" type="image/svg+xml" href="images/favicon-simplon.svg">
 </head>
 
 <body>
-    <div id="menu"></div>
+    <header class="entete">
+        <div class="conteneur barre">
+            <a href="index.html">
+                <img src="images/embleme-simplon-tech.svg" alt="Simplon Tech – Accueil" width="88" height="59">
+            </a>
+            <a class="marque" href="index.html">Simplon Tech / ECDC</a>
+            <nav aria-label="Navigation principale">
+                <a href="index.html">Accueil</a>
+                <a href="epidemies.html">Épidémies</a>
+                <a href="simulation.html">Simulation</a>
+                <a href="presentation.html" aria-current="page">Présentation</a>
+                <a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>
+            </nav>
+        </div>
+    </header>
 
     <main class="conteneur">
+        <section class="logo">
+            <img src="images/simplon-tech.png" alt="Simplon Tech" width="264" height="222">
+        </section>
         <div class="conteneur presentation">
             <section class="intro" aria-labelledby="titre">
                 <h1 id="titre">Présentation de Simplon Tech</h1>
@@ -39,12 +56,13 @@
                         <dd></dd>
                     </div>
                 </dl>
-                <p> Le portail permet de suivre les signalements d’épidémies fictives, de visualiser les tendances et
+                <p> Le portail permet de suivre les signalements d’épidémies fictives, de visualiser les tendances
+                    et
                     d’accéder à des informations sur les mesures de prévention.</p>
             </section>
             <section class="conclusion">
-            <p><i><b>Nous vous invitons à explorer les différentes sections du portail pour découvrir les
-                        fonctionnalités et les informations disponibles.</i></b></p>
+                <p><i><b>Nous vous invitons à explorer les différentes sections du portail pour découvrir les
+                            fonctionnalités et les informations disponibles.</i></b></p>
             </section>
         </div>
     </main>

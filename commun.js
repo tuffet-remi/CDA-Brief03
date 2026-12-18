@@ -10,14 +10,18 @@ const logoNavigation = estAccueil
 document.getElementById('menu').innerHTML =
   '<header class="entete">' +
     '<div class="conteneur barre">' +
+<<<<<<< HEAD
     logoNavigation +
     '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
+=======
+      logoNavigation +
+      '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
+>>>>>>> 135ff198f88e2cf396c9032fd4383331f3eb8703
       '<nav aria-label="Navigation principale">' +
         '<a href="index.html">Accueil</a>' +
         '<a href="epidemies.html">Épidémies</a>' +
         '<a href="simulation.html">Simulation</a>' +
         '<a href="presentation.html">Présentation</a>' +
-        '<a href="contact.html">Contact</a>' +
         '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
       '</nav>' +
     '</div>' +
@@ -25,7 +29,7 @@ document.getElementById('menu').innerHTML =
 
 document.getElementById('pied').innerHTML =
   '<footer class="pied">' +
-  '<div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>' +
+    '<div class="conteneur">Simplon Tech / ECDC · Support de formation CDA</div>' +
   '</footer>';
 
 const lienActif = document.querySelector('nav a[href="' + page + '"]');

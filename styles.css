@@ -165,6 +165,19 @@ tbody tr:nth-child(even) {
   background: #f5f8fb;
 }
 
+tbody tr.epidemie-active td {
+  border-top: 1px solid #ff0000;
+  border-bottom: 1px solid #ff0000;
+}
+
+tbody tr.epidemie-active td:first-child {
+  border-left: 3px solid #ff0000;
+}
+
+tbody tr.epidemie-active td:last-child {
+  border-right: 3px solid #ff0000;
+}
+
 tbody tr.epidemie-plus-infectes {
   background: #ffe7a3;
   font-weight: 700;

@@ -52,8 +52,6 @@ nav a:hover,
   text-decoration: underline;
 }
 
-<<<<<<< Updated upstream
-=======
 #modesombre:hover {
   text-decoration: none;
 }
@@ -63,7 +61,6 @@ nav a:hover,
   text-decoration: none;
 }
 
->>>>>>> Stashed changes
 main {
   padding-block: 2rem;
 }

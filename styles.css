@@ -287,8 +287,7 @@ tbody tr.epidemie-plus-infectes {
 button:hover,
 select:hover,
 a:hover {
-  background-color: #10293f20;
-  font-size: 1.05rem;
+  background-color: #10293f14;
   cursor: pointer;
 }
 

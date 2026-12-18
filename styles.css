@@ -320,11 +320,11 @@ a:hover {
   width: 100%;
 }
 
-  .logo img {
-    width: 100%;
-    max-width: 18rem;
-    height: auto;
-  }
+.logo img {
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+}
 
 
 form {
@@ -365,6 +365,7 @@ button {
   padding: .3rem .65rem;
   align-items: flex-start;
 }
+
 .logo img {
   width: 100%;
   max-width: 18rem;
@@ -397,4 +398,62 @@ button {
 #reinitialiser:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+.faq {
+  margin: 2rem 0;
+}
+
+.faq details {
+  margin-bottom: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #12516b;
+  border-radius: 0.6rem;
+  background-color: #fff;
+}
+
+.faq summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #12516b;
+}
+
+.faq details[open] {
+  border-color: crimson;
+}
+
+.faq details p {
+  margin: 1rem 0 0;
+}
+
+body.mode-sombre .faq details {
+  background-color: #2a2f35;
+  color: #f2f6fa;
+}
+
+body.mode-sombre .faq summary {
+  color: #f2f6fa;
+}
+
+body.mode-sombre .conclusion {
+  color: #ffffff;
+}
+
+body.mode-sombre .faq a,
+body.mode-sombre .faq a:visited {
+  color: #a9d6e5;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+body.mode-sombre .faq a:hover {
+  color: #ffffff;
+}
+
+.conclusion {
+  text-align: center;
+  color: #12516b;
+  font-style: italic;
+  font-weight: bold;
+  margin-top: 1.5rem;
 }

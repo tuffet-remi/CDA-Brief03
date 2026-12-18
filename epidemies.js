@@ -61,6 +61,7 @@ function afficherEpidemies() {
     const ligne = document.createElement('tr');
     // L’ordre des valeurs correspond à celui des colonnes définies dans le HTML.
     const valeurs = [epidemie.nom, zone, epidemie.nombreInfectes, epidemie.dateDebut, dateFin, statut];
+    if (statut === 'Active') ligne.classList.add('epidemie-active');
     for (let j = 0; j < valeurs.length; j++) {
       const cellule = document.createElement('td');
       cellule.textContent = valeurs[j];

@@ -79,7 +79,7 @@ async function chargerEpidemies() {
       }
     }
     epidemieMax.textContent =
-      'Épidémie la plus infectée : ' + plusInfectes.nom +
+      'Épidémie avec le plus d’infectés : ' + plusInfectes.nom +
       ' (' + plusInfectes.nombreInfectes + ' infectés)';
 
     afficherEpidemies();

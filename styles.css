@@ -152,7 +152,8 @@ select {
 }
 
 .tableau {
-  overflow: visible;
+  max-width: 100%;
+  overflow-x: auto;
 }
 
 body.mode-sombre {
@@ -234,13 +235,17 @@ tbody tr:hover {
   background: #10293f20;
 }
 
-.pied {
+#pied {
   margin-top: auto;
+}
+
+.pied {
   padding-block: 0.85rem;
   border-top: 1px solid #747b81;
   background: #fff;
   color: #1f2021;
   font-size: 0.9rem;
+  text-align: center;
 }
 
 

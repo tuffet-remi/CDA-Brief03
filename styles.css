@@ -1,3 +1,18 @@
+:root {
+  --color-bg: #ffffff;
+  --color-bg-alt: #f2f6fa;
+  --color-gradient: linear-gradient(120deg, #10293f, #184d60);
+  --color-dark: #0f172a;
+  --color-dark-alt: #1f2021;
+  --color-text: #172a40;
+  --color-text-alt: #ffffff;
+  --color-border: #d5e0eb;
+  --color-border-alt: #92a6ba;
+  --color-danger: #dc2626;
+}
+
+
+
 * {
   box-sizing: border-box;
 }
@@ -7,8 +22,8 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
-  background: #f2f6fa;
-  color: #172a40;
+  background: var(--color-bg-alt);
+  color: var(--color-text);
   font: 1rem/1.6 system-ui, sans-serif;
 }
 
@@ -18,8 +33,8 @@ body {
 }
 
 .entete {
-  background: #fff;
-  border-bottom: 1px solid #d5e0eb;
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .barre,
@@ -54,11 +69,11 @@ nav a:hover,
 .marque,
 [aria-current="page"] {
   font-weight: 700;
-  color: #fff;
-  border: 1px solid #92a6ba;
+  color: var(--color-text-alt);
+  border: 1px solid var(--color-border-alt);
   border-radius: .5rem .5rem 0 0;
   border-radius: .3rem .3rem 0 0;
-  background: linear-gradient(120deg, #10293f, #184d60);
+  background: var(--color-gradient);
   padding: .3rem .65rem;
 }
 
@@ -70,8 +85,8 @@ main {
   margin-bottom: 1.75rem;
   padding: clamp(1.25rem, 4vw, 2.75rem);
   border-radius: 0.9rem;
-  background: linear-gradient(120deg, #10293f, #184d60);
-  color: #fff;
+  background: var(--color-gradient);
+  color: var(--color-text-alt);
 }
 
 .intro-accueil {
@@ -113,9 +128,9 @@ h2 {
 .indicateurs div,
 .bloc,
 .tableau {
-  border: 1px solid #d5e0eb;
+  border: 1px solid var(--color-border);
   border-radius: 0.7rem;
-  background: #fff;
+  background: var(--color-bg);
 }
 
 .indicateurs div,
@@ -129,7 +144,7 @@ h2 {
 
 dd {
   margin: 0;
-  color: #12516b;
+  color: #172a40;
   font-size: 2rem;
   font-weight: 700;
 }
@@ -320,12 +335,11 @@ a:hover {
   width: 100%;
 }
 
-  .logo img {
-    width: 100%;
-    max-width: 18rem;
-    height: auto;
-  }
-
+.logo img {
+  width: 100%;
+  max-width: 18rem;
+  height: auto;
+}
 
 form {
   display: flex;
@@ -364,11 +378,6 @@ button {
   background: linear-gradient(120deg, #10293f, #184d60);
   padding: .3rem .65rem;
   align-items: flex-start;
-}
-.logo img {
-  width: 100%;
-  max-width: 18rem;
-  height: auto;
 }
 
 .recherche {

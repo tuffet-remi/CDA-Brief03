@@ -9,9 +9,9 @@ const logoNavigation = estAccueil
 
 document.getElementById('menu').innerHTML =
   '<header class="entete">' +
-<<<<<<< HEAD
     '<div class="conteneur barre">' +
-      '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
+    logoNavigation +
+    '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
       '<nav aria-label="Navigation principale">' +
         '<a href="index.html">Accueil</a>' +
         '<a href="epidemies.html">Épidémies</a>' +
@@ -21,19 +21,6 @@ document.getElementById('menu').innerHTML =
         '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
       '</nav>' +
     '</div>' +
-=======
-  '<div class="conteneur barre">' +
-  logoNavigation +
-  '<a class="marque" href="index.html">Simplon Tech / ECDC</a>' +
-  '<nav aria-label="Navigation principale">' +
-  '<a href="index.html">Accueil</a>' +
-  '<a href="epidemies.html">Épidémies</a>' +
-  '<a href="simulation.html">Simulation</a>' +
-  '<a href="presentation.html">Présentation</a>' +
-  '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
-  '</nav>' +
-  '</div>' +
->>>>>>> 05b206168bb0b8966b6554b9a26302af9df7bf88
   '</header>';
 
 document.getElementById('pied').innerHTML =

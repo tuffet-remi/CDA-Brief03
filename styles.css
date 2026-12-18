@@ -320,7 +320,6 @@ a:hover {
   width: 100%;
 }
 
-<<<<<<< HEAD
   .logo img {
     width: 100%;
     max-width: 18rem;
@@ -366,7 +365,6 @@ button {
   padding: .3rem .65rem;
   align-items: flex-start;
 }
-=======
 .logo img {
   width: 100%;
   max-width: 18rem;
@@ -400,4 +398,3 @@ button {
   opacity: 0.5;
   cursor: not-allowed;
 }
->>>>>>> 05b206168bb0b8966b6554b9a26302af9df7bf88

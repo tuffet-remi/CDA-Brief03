@@ -92,6 +92,7 @@ function RechercherEpidemies() {
   const rechercheInput = document.querySelector('#recherche');
   const rechercheValeur = rechercheInput.value.toLowerCase();
 
+<<<<<<< HEAD
   // Filter the epidemics based on the search term
   const epidemiesFiltrees = epidemies.filter(epidemie => {
     return epidemie.nom.toLowerCase().includes(rechercheValeur);
@@ -99,6 +100,9 @@ function RechercherEpidemies() {
 
   // Update the display with the filtered results
   afficherEpidemies(epidemiesFiltrees);
+=======
+  
+>>>>>>> romain
 }
 
 async function chargerEpidemies() {

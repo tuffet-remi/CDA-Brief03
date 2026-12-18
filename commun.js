@@ -16,7 +16,8 @@ document.getElementById('menu').innerHTML =
         '<a href="index.html">Accueil</a>' +
         '<a href="epidemies.html">Épidémies</a>' +
         '<a href="simulation.html">Simulation</a>' +
-        '<a href="presentation.html">Présentation</a>' +
+        '<a href="presentation.html">Présentation Simplon Tech</a>' +
+        '<a href="presentation-ecdc.html">Présentation ECDC</a>' +
         '<a href="contact.html">Contact</a>' +
         '<a id="modesombre" href="#" title="Basculer le mode sombre">🌙</a>' +
       '</nav>' +

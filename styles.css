@@ -17,6 +17,10 @@ body {
   margin-inline: auto;
 }
 
+.entete .conteneur {
+  width: min(100% - 2rem, 90rem);
+}
+
 .entete {
   background: #fff;
   border-bottom: 1px solid #d5e0eb;
@@ -304,6 +308,18 @@ tbody tr:hover {
     margin-left: 0;
     width: 100%;
   }
+
+  .entete {
+    position: relative;
+  }
+
+  #modesombre {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.4rem;
+    padding: 0.3rem;
+  }
 }
 
 button:hover,
@@ -456,4 +472,32 @@ body.mode-sombre .faq a:hover {
   font-style: italic;
   font-weight: bold;
   margin-top: 1.5rem;
+}
+
+.missions {
+  margin: 2rem 0;
+}
+
+.missions li {
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.missions li::marker {
+  color: crimson;
+}
+
+.missions a {
+  color: #12516b;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+body.mode-sombre .missions a,
+body.mode-sombre .missions a:visited {
+  color: #a9d6e5;
+}
+
+body.mode-sombre .missions a:hover {
+  color: #ffffff;
 }

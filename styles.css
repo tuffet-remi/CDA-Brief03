@@ -42,17 +42,6 @@ nav a {
   text-decoration: none;
 }
 
-.marque,
-[aria-current="page"] {
-  font-weight: 700;
-  color: #fff;
-  border: 1px solid #92a6ba;
-  border-radius: .5rem .5rem 0 0;
-  border-radius: .3rem .3rem 0 0;
-  background: linear-gradient(120deg, #10293f, #184d60);
-  padding: .3rem .65rem;
-}
-
 nav a:hover,
 [aria-current="page"] {
   text-decoration: underline;
@@ -64,7 +53,13 @@ nav a:hover,
 
 .marque,
 [aria-current="page"] {
-  text-decoration: none;
+  font-weight: 700;
+  color: #fff;
+  border: 1px solid #92a6ba;
+  border-radius: .5rem .5rem 0 0;
+  border-radius: .3rem .3rem 0 0;
+  background: linear-gradient(120deg, #10293f, #184d60);
+  padding: .3rem .65rem;
 }
 
 main {
@@ -287,6 +282,13 @@ tbody tr.epidemie-plus-infectes {
     width: 100%;
     text-align: center;
   }
+}
+
+button:hover,
+select:hover,
+a:hover {
+  background-color: #10293f14;
+  cursor: pointer;
 }
 
   .logo {

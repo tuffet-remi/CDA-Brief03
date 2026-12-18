@@ -192,7 +192,12 @@ body.mode-sombre thead {
   color: var(--color-dark-text);
   border-color: var(--color-dark-border);
 }
-
+body.mode-sombre input,
+body.mode-sombre textarea {
+  background: var(--color-dark);
+  color: var(--color-dark-text);
+  border-color: var(--color-dark-border);
+}
 body.mode-sombre tbody tr:nth-child(even) {
   background: var(--color-dark-even);
 }

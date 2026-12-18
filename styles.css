@@ -57,6 +57,10 @@ nav a:hover,
   text-decoration: underline;
 }
 
+#modesombre:hover {
+  text-decoration: none;
+}
+
 .marque,
 [aria-current="page"] {
   text-decoration: none;
@@ -153,6 +157,35 @@ select {
 
 .tableau {
   overflow: visible;
+}
+
+body.mode-sombre {
+  background: #1f2021;
+  color: #f2f6fa;
+}
+
+body.mode-sombre .entete,
+body.mode-sombre .pied,
+body.mode-sombre .indicateurs div,
+body.mode-sombre .bloc,
+body.mode-sombre .tableau,
+body.mode-sombre select,
+body.mode-sombre thead {
+  background: #2a2f35;
+  color: #f2f6fa;
+  border-color: #4c5966;
+}
+
+body.mode-sombre tbody tr:nth-child(even) {
+  background: #24282d;
+}
+
+body.mode-sombre dd {
+  color: #a9d6e5;
+}
+
+.modesombre{
+  text-decoration: none;
 }
 
 table {

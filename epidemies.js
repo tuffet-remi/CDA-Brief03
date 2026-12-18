@@ -2,12 +2,15 @@ const filtre = document.querySelector('#statut');
 const filtreZone = document.querySelector('#zone');
 const tableau = document.querySelector('#lignes-epidemies');
 const etat = document.querySelector('#etat');
+const epidemieMax = document.querySelector('#epidemie-max');
 let epidemies = [];
 
 function afficherEpidemies() {
   // On retire les anciennes lignes avant d’afficher les résultats du filtre.
   tableau.textContent = '';
   let nombreAffiche = 0;
+  let epidemiePlusInfectes = null;
+  let nombreMaximumInfectes = -1;
 
   for (let i = 0; i < epidemies.length; i++) {
     const epidemie = epidemies[i];
@@ -28,6 +31,11 @@ function afficherEpidemies() {
       continue;
     }
 
+    if (epidemie.nombreInfectes > nombreMaximumInfectes) {
+      nombreMaximumInfectes = epidemie.nombreInfectes;
+      epidemiePlusInfectes = epidemie;
+    }
+
     const ligne = document.createElement('tr');
     // L’ordre des valeurs correspond à celui des colonnes définies dans le HTML.
     const valeurs = [epidemie.nom, zone, epidemie.nombreInfectes, epidemie.dateDebut, dateFin, statut];
@@ -44,7 +52,9 @@ function afficherEpidemies() {
   if (nombreAffiche === 0) {
     etat.textContent = 'Aucun signalement pour ce filtre.';
   } else {
-    etat.textContent = 'Signalements affichés (' + nombreAffiche + ')';
+    etat.textContent =
+      'Signalements affichés (' + nombreAffiche + ') · Épidémie la plus infectée : ' +
+      epidemiePlusInfectes.nom + ' (' + nombreMaximumInfectes + ' infectés)';
   }
 }
 
@@ -61,6 +71,16 @@ async function chargerEpidemies() {
     if (!Array.isArray(epidemies)) {
       throw new Error('Une liste de signalements est attendue.');
     }
+
+    let plusInfectes = epidemies[0];
+    for (let i = 1; i < epidemies.length; i++) {
+      if (epidemies[i].nombreInfectes > plusInfectes.nombreInfectes) {
+        plusInfectes = epidemies[i];
+      }
+    }
+    epidemieMax.textContent =
+      'Épidémie la plus infectée : ' + plusInfectes.nom +
+      ' (' + plusInfectes.nombreInfectes + ' infectés)';
 
     afficherEpidemies();
     filtre.disabled = false;

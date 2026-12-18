@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 64 64"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="favicon-simplon.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="18.234375"
+     inkscape:cx="32"
+     inkscape:cy="27.612682"
+     inkscape:window-width="2560"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg4" />
+  <path
+     fill="#dc143c"
+     stroke="#12516b"
+     stroke-width="2"
+     stroke-linejoin="round"
+     d="M 2,2 H 62 L 56,13 H 39 V 61 H 25 L 25.329048,13.987147 24.624487,12.957615 8.6032562,13 Z"
+     id="path1"
+     sodipodi:nodetypes="cccccccccc" />
+  <path
+     fill="white"
+     stroke="#12516b"
+     stroke-width="2"
+     stroke-linejoin="round"
+     d="M56 23C51 11 28 10 15 18C-2 29 9 40 29 43C45 46 48 51 35 54C23 57 11 50 5 43C5 59 23 64 39 61C61 57 65 39 43 34C31 31 16 31 23 24C29 18 39 21 45 25C51 29 60 28 56 23Z"
+     id="path2" />
+  <path
+     fill="#dc143c"
+     d="m 26.101372,29.383889 12.076006,1.754927 -0.05635,15.890318 -12.188716,-1.809769 z"
+     id="path3"
+     sodipodi:nodetypes="ccccc"
+     style="stroke-width:1.01371" />
+  <path
+     fill="#DC143C"
+     d="M46 19Q54 19 55 24Q47 27 46 19Z"
+     id="path4" />
+  <path
+     style="fill:#12516b;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:3.71048;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.1;stroke-dashoffset:26.4;paint-order:stroke fill markers"
+     d="m 24.514139,28.765382 c -0.05484,16.665632 -0.219366,17.780804 -0.219366,17.780804 l 1.754927,0.123908 0.164525,-18.152528 z"
+     id="path10" />
+  <path
+     style="fill:#12516b;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:4.24399;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4.1;stroke-dashoffset:26.4;paint-order:stroke fill markers"
+     d="M 38.012265,28.934736 C 37.955858,50.131808 37.786632,51.5502 37.786632,51.5502 l 1.805067,0.157598 0.169226,-23.08826 z"
+     id="path10-9" />
+</svg>

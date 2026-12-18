@@ -3,6 +3,11 @@ const filtreZone = document.querySelector('#zone');
 const tableau = document.querySelector('#lignes-epidemies');
 const etat = document.querySelector('#etat');
 const epidemieMax = document.querySelector('#epidemie-max');
+const epidemieEst = document.querySelector('#epidemie-est');
+const epidemieOuest = document.querySelector('#epidemie-ouest');
+const epidemieCentrale = document.querySelector('#epidemie-centrale');
+const epidemieNord = document.querySelector('#epidemie-nord');
+const epidemieSud = document.querySelector('#epidemie-sud');
 let epidemies = [];
 
 function afficherEpidemies() {
@@ -11,12 +16,29 @@ function afficherEpidemies() {
   let nombreAffiche = 0;
   let epidemiePlusInfectes = null;
   let nombreMaximumInfectes = -1;
+  let nombreInfectesEuropeEst = 0;
+  let nombreInfectesEuropeOuest = 0;
+  let nombreInfectesEuropeCentrale = 0;
+  let nombreInfectesEuropeNord = 0;
+  let nombreInfectesEuropeSud = 0;
 
   for (let i = 0; i < epidemies.length; i++) {
     const epidemie = epidemies[i];
     let statut = 'Terminée';
     let zone = epidemie.zone;
     let dateFin = epidemie.dateFin;
+
+    if (epidemie.zone === 'Europe de l’Est') {
+      nombreInfectesEuropeEst += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe de l’Ouest') {
+      nombreInfectesEuropeOuest += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe centrale') {
+      nombreInfectesEuropeCentrale += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe du Nord') {
+      nombreInfectesEuropeNord += epidemie.nombreInfectes;
+    } else if (epidemie.zone === 'Europe du Sud') {
+      nombreInfectesEuropeSud += epidemie.nombreInfectes;
+    }
 
     if (dateFin === null) {
       statut = 'Active';
@@ -49,6 +71,12 @@ function afficherEpidemies() {
     nombreAffiche++;
   }
 
+  epidemieEst.textContent = 'Europe de l’Est : ' + nombreInfectesEuropeEst;
+  epidemieOuest.textContent = 'Europe de l’Ouest : ' + nombreInfectesEuropeOuest;
+  epidemieCentrale.textContent = 'Europe centrale : ' + nombreInfectesEuropeCentrale;
+  epidemieNord.textContent = 'Europe du Nord : ' + nombreInfectesEuropeNord;
+  epidemieSud.textContent = 'Europe du Sud : ' + nombreInfectesEuropeSud;
+
   if (nombreAffiche === 0) {
     etat.textContent = 'Aucun signalement pour ce filtre.';
   } else {
@@ -70,7 +98,7 @@ async function chargerEpidemies() {
     if (!Array.isArray(epidemies)) {
       throw new Error('Une liste de signalements est attendue.');
     }
-
+    
     let plusInfectes = epidemies[0];
     for (let i = 1; i < epidemies.length; i++) {
       if (epidemies[i].nombreInfectes > plusInfectes.nombreInfectes) {

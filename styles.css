@@ -222,6 +222,10 @@ tbody tr.epidemie-plus-infectes {
   font-weight: 700;
 }
 
+tbody tr:hover {
+  background: #10293f20;
+}
+
 .pied {
   margin-top: auto;
   padding-block: 0.85rem;
@@ -287,7 +291,7 @@ tbody tr.epidemie-plus-infectes {
 button:hover,
 select:hover,
 a:hover {
-  background-color: #10293f14;
+  background-color: #10293f20;
   cursor: pointer;
 }
 
